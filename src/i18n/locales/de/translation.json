@@ -1,0 +1,64 @@
+{
+  "app": {
+    "name": "Analyze MyBet",
+    "tagline": "Sportwetten-Tracker und Bankroll-Management"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "bankrolls": "Bankrolls",
+    "bets": "Wetten",
+    "analyzer": "Analyzer",
+    "optimybet": "OptiMybet",
+    "montante": "Montante",
+    "bilans": "Berichte",
+    "settings": "Einstellungen",
+    "notifications": "Benachrichtigungen"
+  },
+  "auth": {
+    "login": "Anmelden",
+    "signup": "Registrieren",
+    "email": "E-Mail",
+    "password": "Passwort",
+    "username": "Benutzername",
+    "logout": "Abmelden"
+  },
+  "bankroll": {
+    "title": "Meine Bankrolls",
+    "create": "Bankroll erstellen",
+    "name": "Name",
+    "capital": "Anfangskapital",
+    "balance": "Aktueller Kontostand",
+    "currency": "Währung"
+  },
+  "bet": {
+    "title": "Meine Wetten",
+    "create": "Wette hinzufügen",
+    "types": {
+      "simple": "Einzelwette",
+      "combined": "Kombiwette",
+      "system": "Systemwette"
+    },
+    "directions": {
+      "back": "Back",
+      "lay": "Lay"
+    },
+    "results": {
+      "pending": "Ausstehend",
+      "won": "Gewonnen",
+      "lost": "Verloren",
+      "void": "Ungültig",
+      "cashout": "Cashout"
+    }
+  },
+  "common": {
+    "save": "Speichern",
+    "cancel": "Abbrechen",
+    "delete": "Löschen",
+    "edit": "Bearbeiten",
+    "search": "Suchen",
+    "loading": "Laden...",
+    "noData": "Keine Daten",
+    "export": "Exportieren",
+    "filter": "Filtern"
+  }
+}

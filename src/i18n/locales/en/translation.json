@@ -1,0 +1,64 @@
+{
+  "app": {
+    "name": "Analyze MyBet",
+    "tagline": "Sports betting tracker and bankroll management"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "bankrolls": "Bankrolls",
+    "bets": "Bets",
+    "analyzer": "Analyzer",
+    "optimybet": "OptiMybet",
+    "montante": "Montante",
+    "bilans": "Reports",
+    "settings": "Settings",
+    "notifications": "Notifications"
+  },
+  "auth": {
+    "login": "Log in",
+    "signup": "Sign up",
+    "email": "Email",
+    "password": "Password",
+    "username": "Username",
+    "logout": "Log out"
+  },
+  "bankroll": {
+    "title": "My Bankrolls",
+    "create": "Create bankroll",
+    "name": "Name",
+    "capital": "Initial capital",
+    "balance": "Current balance",
+    "currency": "Currency"
+  },
+  "bet": {
+    "title": "My Bets",
+    "create": "Add a bet",
+    "types": {
+      "simple": "Single",
+      "combined": "Parlay",
+      "system": "System"
+    },
+    "directions": {
+      "back": "Back",
+      "lay": "Lay"
+    },
+    "results": {
+      "pending": "Pending",
+      "won": "Won",
+      "lost": "Lost",
+      "void": "Void",
+      "cashout": "Cashout"
+    }
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "search": "Search",
+    "loading": "Loading...",
+    "noData": "No data",
+    "export": "Export",
+    "filter": "Filter"
+  }
+}

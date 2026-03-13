@@ -1,0 +1,64 @@
+{
+  "app": {
+    "name": "Analyze MyBet",
+    "tagline": "Tracker scommesse sportive e gestione del bankroll"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "bankrolls": "Bankrolls",
+    "bets": "Scommesse",
+    "analyzer": "Analyzer",
+    "optimybet": "OptiMybet",
+    "montante": "Montante",
+    "bilans": "Report",
+    "settings": "Impostazioni",
+    "notifications": "Notifiche"
+  },
+  "auth": {
+    "login": "Accedi",
+    "signup": "Registrati",
+    "email": "Email",
+    "password": "Password",
+    "username": "Nome utente",
+    "logout": "Esci"
+  },
+  "bankroll": {
+    "title": "I miei Bankrolls",
+    "create": "Crea bankroll",
+    "name": "Nome",
+    "capital": "Capitale iniziale",
+    "balance": "Saldo attuale",
+    "currency": "Valuta"
+  },
+  "bet": {
+    "title": "Le mie Scommesse",
+    "create": "Aggiungi scommessa",
+    "types": {
+      "simple": "Singola",
+      "combined": "Multipla",
+      "system": "Sistema"
+    },
+    "directions": {
+      "back": "Back",
+      "lay": "Lay"
+    },
+    "results": {
+      "pending": "In attesa",
+      "won": "Vinta",
+      "lost": "Persa",
+      "void": "Annullata",
+      "cashout": "Cashout"
+    }
+  },
+  "common": {
+    "save": "Salva",
+    "cancel": "Annulla",
+    "delete": "Elimina",
+    "edit": "Modifica",
+    "search": "Cerca",
+    "loading": "Caricamento...",
+    "noData": "Nessun dato",
+    "export": "Esporta",
+    "filter": "Filtra"
+  }
+}

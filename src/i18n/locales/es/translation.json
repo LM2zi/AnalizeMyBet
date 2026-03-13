@@ -1,0 +1,64 @@
+{
+  "app": {
+    "name": "Analyze MyBet",
+    "tagline": "Seguimiento de apuestas deportivas y gestión de bankroll"
+  },
+  "nav": {
+    "dashboard": "Panel",
+    "bankrolls": "Bankrolls",
+    "bets": "Apuestas",
+    "analyzer": "Analyzer",
+    "optimybet": "OptiMybet",
+    "montante": "Montante",
+    "bilans": "Informes",
+    "settings": "Configuración",
+    "notifications": "Notificaciones"
+  },
+  "auth": {
+    "login": "Iniciar sesión",
+    "signup": "Registrarse",
+    "email": "Correo electrónico",
+    "password": "Contraseña",
+    "username": "Nombre de usuario",
+    "logout": "Cerrar sesión"
+  },
+  "bankroll": {
+    "title": "Mis Bankrolls",
+    "create": "Crear bankroll",
+    "name": "Nombre",
+    "capital": "Capital inicial",
+    "balance": "Saldo actual",
+    "currency": "Moneda"
+  },
+  "bet": {
+    "title": "Mis Apuestas",
+    "create": "Añadir apuesta",
+    "types": {
+      "simple": "Simple",
+      "combined": "Combinada",
+      "system": "Sistema"
+    },
+    "directions": {
+      "back": "Back",
+      "lay": "Lay"
+    },
+    "results": {
+      "pending": "Pendiente",
+      "won": "Ganada",
+      "lost": "Perdida",
+      "void": "Anulada",
+      "cashout": "Cashout"
+    }
+  },
+  "common": {
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "search": "Buscar",
+    "loading": "Cargando...",
+    "noData": "Sin datos",
+    "export": "Exportar",
+    "filter": "Filtrar"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "app": {
+    "name": "Analyze MyBet",
+    "tagline": "Suivi de paris sportifs et gestion de bankroll"
+  },
+  "nav": {
+    "dashboard": "Tableau de bord",
+    "bankrolls": "Bankrolls",
+    "bets": "Paris",
+    "analyzer": "Analyzer",
+    "optimybet": "OptiMybet",
+    "montante": "Montante",
+    "bilans": "Bilans",
+    "settings": "Paramètres",
+    "notifications": "Notifications"
+  },
+  "auth": {
+    "login": "Connexion",
+    "signup": "Inscription",
+    "email": "Email",
+    "password": "Mot de passe",
+    "username": "Nom d'utilisateur",
+    "logout": "Déconnexion"
+  },
+  "bankroll": {
+    "title": "Mes Bankrolls",
+    "create": "Créer une bankroll",
+    "name": "Nom",
+    "capital": "Capital initial",
+    "balance": "Solde actuel",
+    "currency": "Devise"
+  },
+  "bet": {
+    "title": "Mes Paris",
+    "create": "Ajouter un pari",
+    "types": {
+      "simple": "Simple",
+      "combined": "Combiné",
+      "system": "Système"
+    },
+    "directions": {
+      "back": "Back",
+      "lay": "Lay"
+    },
+    "results": {
+      "pending": "En attente",
+      "won": "Gagné",
+      "lost": "Perdu",
+      "void": "Annulé",
+      "cashout": "Cashout"
+    }
+  },
+  "common": {
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "search": "Rechercher",
+    "loading": "Chargement...",
+    "noData": "Aucune donnée",
+    "export": "Exporter",
+    "filter": "Filtrer"
+  }
+}
