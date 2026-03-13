@@ -4,6 +4,7 @@ mod models;
 
 use db::connection::{init_db, DbState};
 use std::sync::Mutex;
+use tauri::Manager;
 
 #[cfg_attr(mobile, tauri::mobile_entry_point)]
 pub fn run() {

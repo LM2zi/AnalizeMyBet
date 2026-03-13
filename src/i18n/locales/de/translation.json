@@ -19,20 +19,47 @@
     "signup": "Registrieren",
     "email": "E-Mail",
     "password": "Passwort",
+    "confirmPassword": "Passwort bestätigen",
     "username": "Benutzername",
-    "logout": "Abmelden"
+    "logout": "Abmelden",
+    "loginButton": "Anmelden",
+    "signupButton": "Registrieren",
+    "noAccount": "Noch kein Konto?",
+    "hasAccount": "Bereits ein Konto?",
+    "error": {
+      "invalidCredentials": "Ungültige E-Mail oder Passwort",
+      "emailTaken": "Diese E-Mail wird bereits verwendet",
+      "generic": "Ein Fehler ist aufgetreten",
+      "passwordMismatch": "Passwörter stimmen nicht überein",
+      "requiredField": "Dieses Feld ist erforderlich"
+    }
   },
   "bankroll": {
     "title": "Meine Bankrolls",
     "create": "Bankroll erstellen",
     "name": "Name",
+    "description": "Beschreibung",
     "capital": "Anfangskapital",
     "balance": "Aktueller Kontostand",
-    "currency": "Währung"
+    "currency": "Währung",
+    "createdAt": "Erstellt am",
+    "noBankrolls": "Noch keine Bankrolls. Erstellen Sie eine, um zu beginnen.",
+    "back": "Zurück zu Bankrolls"
   },
   "bet": {
     "title": "Meine Wetten",
     "create": "Wette hinzufügen",
+    "stake": "Einsatz",
+    "odds": "Quote",
+    "potentialGain": "Möglicher Gewinn",
+    "result": "Ergebnis",
+    "date": "Datum",
+    "description": "Beschreibung",
+    "betType": "Wettart",
+    "direction": "Richtung",
+    "selectBankroll": "Bankroll auswählen",
+    "noBets": "Noch keine Wetten. Fügen Sie eine hinzu.",
+    "noBankrollSelected": "Wählen Sie eine Bankroll aus, um Wetten zu sehen.",
     "types": {
       "simple": "Einzelwette",
       "combined": "Kombiwette",
@@ -49,6 +76,29 @@
       "void": "Ungültig",
       "cashout": "Cashout"
     }
+  },
+  "analyzer": {
+    "title": "Analyzer",
+    "selectBankroll": "Bankroll auswählen",
+    "totalBets": "Gesamte Wetten",
+    "winRate": "Gewinnrate",
+    "roi": "ROI",
+    "netProfitLoss": "Netto Gewinn / Verlust",
+    "totalStaked": "Gesamt eingesetzt",
+    "totalReturns": "Gesamte Rückflüsse",
+    "avgOdds": "Durchschnittliche Quote",
+    "bankrollEvolution": "Bankroll-Entwicklung",
+    "noData": "Fügen Sie Wetten hinzu, um Statistiken zu sehen."
+  },
+  "settings": {
+    "title": "Einstellungen",
+    "language": "Sprache",
+    "displayName": "Anzeigename",
+    "saved": "Einstellungen gespeichert",
+    "account": "Konto",
+    "preferences": "Präferenzen",
+    "dangerZone": "Gefahrenzone",
+    "logoutConfirm": "Möchten Sie sich wirklich abmelden?"
   },
   "common": {
     "save": "Speichern",

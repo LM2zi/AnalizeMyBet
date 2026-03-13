@@ -19,20 +19,47 @@
     "signup": "Sign up",
     "email": "Email",
     "password": "Password",
+    "confirmPassword": "Confirm password",
     "username": "Username",
-    "logout": "Log out"
+    "logout": "Log out",
+    "loginButton": "Log in",
+    "signupButton": "Sign up",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "error": {
+      "invalidCredentials": "Invalid email or password",
+      "emailTaken": "This email is already taken",
+      "generic": "An error occurred",
+      "passwordMismatch": "Passwords do not match",
+      "requiredField": "This field is required"
+    }
   },
   "bankroll": {
     "title": "My Bankrolls",
     "create": "Create bankroll",
     "name": "Name",
+    "description": "Description",
     "capital": "Initial capital",
     "balance": "Current balance",
-    "currency": "Currency"
+    "currency": "Currency",
+    "createdAt": "Created on",
+    "noBankrolls": "No bankrolls yet. Create one to get started.",
+    "back": "Back to bankrolls"
   },
   "bet": {
     "title": "My Bets",
     "create": "Add a bet",
+    "stake": "Stake",
+    "odds": "Odds",
+    "potentialGain": "Potential gain",
+    "result": "Result",
+    "date": "Date",
+    "description": "Description",
+    "betType": "Bet type",
+    "direction": "Direction",
+    "selectBankroll": "Select a bankroll",
+    "noBets": "No bets yet. Add one to get started.",
+    "noBankrollSelected": "Select a bankroll to view bets.",
     "types": {
       "simple": "Single",
       "combined": "Parlay",
@@ -49,6 +76,29 @@
       "void": "Void",
       "cashout": "Cashout"
     }
+  },
+  "analyzer": {
+    "title": "Analyzer",
+    "selectBankroll": "Select a bankroll",
+    "totalBets": "Total bets",
+    "winRate": "Win rate",
+    "roi": "ROI",
+    "netProfitLoss": "Net Profit / Loss",
+    "totalStaked": "Total staked",
+    "totalReturns": "Total returns",
+    "avgOdds": "Average odds",
+    "bankrollEvolution": "Bankroll evolution",
+    "noData": "Add bets to see statistics."
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "displayName": "Display name",
+    "saved": "Settings saved",
+    "account": "Account",
+    "preferences": "Preferences",
+    "dangerZone": "Danger zone",
+    "logoutConfirm": "Are you sure you want to log out?"
   },
   "common": {
     "save": "Save",

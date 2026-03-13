@@ -19,20 +19,47 @@
     "signup": "Inscription",
     "email": "Email",
     "password": "Mot de passe",
+    "confirmPassword": "Confirmer le mot de passe",
     "username": "Nom d'utilisateur",
-    "logout": "Déconnexion"
+    "logout": "Déconnexion",
+    "loginButton": "Se connecter",
+    "signupButton": "S'inscrire",
+    "noAccount": "Pas encore de compte ?",
+    "hasAccount": "Déjà un compte ?",
+    "error": {
+      "invalidCredentials": "Email ou mot de passe invalide",
+      "emailTaken": "Cet email est déjà utilisé",
+      "generic": "Une erreur est survenue",
+      "passwordMismatch": "Les mots de passe ne correspondent pas",
+      "requiredField": "Ce champ est obligatoire"
+    }
   },
   "bankroll": {
     "title": "Mes Bankrolls",
     "create": "Créer une bankroll",
     "name": "Nom",
+    "description": "Description",
     "capital": "Capital initial",
     "balance": "Solde actuel",
-    "currency": "Devise"
+    "currency": "Devise",
+    "createdAt": "Créée le",
+    "noBankrolls": "Aucune bankroll. Créez-en une pour commencer.",
+    "back": "Retour aux bankrolls"
   },
   "bet": {
     "title": "Mes Paris",
     "create": "Ajouter un pari",
+    "stake": "Mise",
+    "odds": "Cote",
+    "potentialGain": "Gain potentiel",
+    "result": "Résultat",
+    "date": "Date",
+    "description": "Description",
+    "betType": "Type de pari",
+    "direction": "Direction",
+    "selectBankroll": "Sélectionner une bankroll",
+    "noBets": "Aucun pari. Ajoutez-en un pour commencer.",
+    "noBankrollSelected": "Sélectionnez une bankroll pour voir les paris.",
     "types": {
       "simple": "Simple",
       "combined": "Combiné",
@@ -49,6 +76,29 @@
       "void": "Annulé",
       "cashout": "Cashout"
     }
+  },
+  "analyzer": {
+    "title": "Analyzer",
+    "selectBankroll": "Sélectionner une bankroll",
+    "totalBets": "Total paris",
+    "winRate": "Taux de réussite",
+    "roi": "ROI",
+    "netProfitLoss": "Profit / Perte net",
+    "totalStaked": "Total misé",
+    "totalReturns": "Total retours",
+    "avgOdds": "Cote moyenne",
+    "bankrollEvolution": "Évolution de la bankroll",
+    "noData": "Ajoutez des paris pour voir les statistiques."
+  },
+  "settings": {
+    "title": "Paramètres",
+    "language": "Langue",
+    "displayName": "Nom d'affichage",
+    "saved": "Paramètres enregistrés",
+    "account": "Compte",
+    "preferences": "Préférences",
+    "dangerZone": "Zone de danger",
+    "logoutConfirm": "Êtes-vous sûr de vouloir vous déconnecter ?"
   },
   "common": {
     "save": "Enregistrer",

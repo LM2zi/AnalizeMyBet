@@ -1,5 +1,6 @@
 import { createHashRouter } from "react-router";
 import { AppLayout } from "@/components/layout/AppLayout";
+import { ProtectedRoute } from "@/components/auth/ProtectedRoute";
 import { LoginPage } from "@/features/auth/pages/LoginPage";
 import { SignupPage } from "@/features/auth/pages/SignupPage";
 import { DashboardPage } from "@/features/auth/pages/DashboardPage";
@@ -23,19 +24,24 @@ export const router = createHashRouter([
   },
   {
     path: "/",
-    element: <AppLayout />,
+    element: <ProtectedRoute />,
     children: [
-      { index: true, element: <DashboardPage /> },
-      { path: "bankrolls", element: <BankrollListPage /> },
-      { path: "bankrolls/:id", element: <BankrollDetailPage /> },
-      { path: "bets", element: <BetListPage /> },
-      { path: "bets/new", element: <BetFormPage /> },
-      { path: "bets/:id/edit", element: <BetFormPage /> },
-      { path: "analyzer", element: <AnalyzerPage /> },
-      { path: "optimybet", element: <OptimybetPage /> },
-      { path: "montante", element: <MontantePage /> },
-      { path: "bilans", element: <BilansPage /> },
-      { path: "settings", element: <SettingsPage /> },
+      {
+        element: <AppLayout />,
+        children: [
+          { index: true, element: <DashboardPage /> },
+          { path: "bankrolls", element: <BankrollListPage /> },
+          { path: "bankrolls/:id", element: <BankrollDetailPage /> },
+          { path: "bets", element: <BetListPage /> },
+          { path: "bets/new", element: <BetFormPage /> },
+          { path: "bets/:id/edit", element: <BetFormPage /> },
+          { path: "analyzer", element: <AnalyzerPage /> },
+          { path: "optimybet", element: <OptimybetPage /> },
+          { path: "montante", element: <MontantePage /> },
+          { path: "bilans", element: <BilansPage /> },
+          { path: "settings", element: <SettingsPage /> },
+        ],
+      },
     ],
   },
 ]);

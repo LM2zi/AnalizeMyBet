@@ -5,6 +5,8 @@ import type { Bet } from "@/types/bet";
 interface BetState {
   bets: Bet[];
   loading: boolean;
+  selectedBankrollId: string | null;
+  setSelectedBankrollId: (id: string | null) => void;
   fetchBets: (bankrollId: string) => Promise<void>;
   createBet: (params: {
     bankrollId: string;
@@ -20,6 +22,8 @@ interface BetState {
 export const useBetStore = create<BetState>((set) => ({
   bets: [],
   loading: false,
+  selectedBankrollId: null,
+  setSelectedBankrollId: (id) => set({ selectedBankrollId: id }),
   fetchBets: async (bankrollId) => {
     set({ loading: true });
     const bets = await invoke<Bet[]>("list_bets", { bankrollId });

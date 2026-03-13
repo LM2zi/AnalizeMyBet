@@ -19,20 +19,47 @@
     "signup": "Registrarse",
     "email": "Correo electrónico",
     "password": "Contraseña",
+    "confirmPassword": "Confirmar contraseña",
     "username": "Nombre de usuario",
-    "logout": "Cerrar sesión"
+    "logout": "Cerrar sesión",
+    "loginButton": "Iniciar sesión",
+    "signupButton": "Registrarse",
+    "noAccount": "¿No tienes cuenta?",
+    "hasAccount": "¿Ya tienes cuenta?",
+    "error": {
+      "invalidCredentials": "Correo o contraseña inválidos",
+      "emailTaken": "Este correo ya está en uso",
+      "generic": "Ocurrió un error",
+      "passwordMismatch": "Las contraseñas no coinciden",
+      "requiredField": "Este campo es obligatorio"
+    }
   },
   "bankroll": {
     "title": "Mis Bankrolls",
     "create": "Crear bankroll",
     "name": "Nombre",
+    "description": "Descripción",
     "capital": "Capital inicial",
     "balance": "Saldo actual",
-    "currency": "Moneda"
+    "currency": "Moneda",
+    "createdAt": "Creada el",
+    "noBankrolls": "No hay bankrolls. Crea una para empezar.",
+    "back": "Volver a bankrolls"
   },
   "bet": {
     "title": "Mis Apuestas",
     "create": "Añadir apuesta",
+    "stake": "Apuesta",
+    "odds": "Cuota",
+    "potentialGain": "Ganancia potencial",
+    "result": "Resultado",
+    "date": "Fecha",
+    "description": "Descripción",
+    "betType": "Tipo de apuesta",
+    "direction": "Dirección",
+    "selectBankroll": "Seleccionar bankroll",
+    "noBets": "No hay apuestas. Añade una para empezar.",
+    "noBankrollSelected": "Selecciona un bankroll para ver las apuestas.",
     "types": {
       "simple": "Simple",
       "combined": "Combinada",
@@ -49,6 +76,29 @@
       "void": "Anulada",
       "cashout": "Cashout"
     }
+  },
+  "analyzer": {
+    "title": "Analyzer",
+    "selectBankroll": "Seleccionar bankroll",
+    "totalBets": "Total apuestas",
+    "winRate": "Tasa de acierto",
+    "roi": "ROI",
+    "netProfitLoss": "Beneficio / Pérdida neta",
+    "totalStaked": "Total apostado",
+    "totalReturns": "Total retornos",
+    "avgOdds": "Cuota media",
+    "bankrollEvolution": "Evolución del bankroll",
+    "noData": "Añade apuestas para ver estadísticas."
+  },
+  "settings": {
+    "title": "Configuración",
+    "language": "Idioma",
+    "displayName": "Nombre para mostrar",
+    "saved": "Configuración guardada",
+    "account": "Cuenta",
+    "preferences": "Preferencias",
+    "dangerZone": "Zona de peligro",
+    "logoutConfirm": "¿Estás seguro de que quieres cerrar sesión?"
   },
   "common": {
     "save": "Guardar",
