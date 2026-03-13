@@ -32,6 +32,9 @@ src-tauri/gen/
 *.sw?
 Thumbs.db
 
+# Claude Code
+.claude/
+
 # Environment
 .env
 .env.local
